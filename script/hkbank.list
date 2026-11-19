@@ -101,8 +101,8 @@ HOST-SUFFIX,three.com.hk,香港节点
 HOST-KEYWORD,sosimhk,香港节点
 
 #stripe
-HOST-KEYWORD,stripe,香港节点
-HOST-KEYWORD,stripecdn,香港节点
+#HOST-KEYWORD,stripe,香港节点
+#HOST-KEYWORD,stripecdn,香港节点
 
 #yuu
 HOST-SUFFIX,rta-os.com,香港节点
