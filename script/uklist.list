@@ -52,7 +52,7 @@ HOST-KEYWORD,algbra,英国专用
 
 #creditkarma
 HOST-KEYWORD,creditkarma,英国专用
-HOST-SUFFIX,appsflyersdk.com,英国专用
+#HOST-SUFFIX,appsflyersdk.com,英国专用
 
 #moneysupermarket
 HOST-KEYWORD,moneysupermarket,英国专用
