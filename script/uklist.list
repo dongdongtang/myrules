@@ -273,7 +273,7 @@ HOST-KEYWORD,mixpanel,英国专用
 HOST-KEYWORD,argent,英国专用
 
 #lemfi
-HOST-KEYWORD,appsflyersdk,英国专用
+#HOST-KEYWORD,appsflyersdk,英国专用
 HOST-SUFFIX,crowdin.net,英国专用
 HOST-SUFFIX,lemonade.finance,英国专用
 
@@ -338,7 +338,7 @@ HOST-SUFFIX,coldbookfly.ru,英国专用
 HOST-SUFFIX,cashbacksrv.com,英国专用
 HOST-KEYWORD,launchdarkly,英国专用
 HOST-KEYWORD,verygood,英国专用
-HOST-SUFFIX,marketingcloudapis.com,英国专用
+#HOST-SUFFIX,marketingcloudapis.com,英国专用
 #HOST-KEYWORD,collector,英国专用
 HOST-SUFFIX,cdndtl.co.uk,英国专用
 HOST-SUFFIX,braze.eu,英国专用
