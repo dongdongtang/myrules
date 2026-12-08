@@ -315,8 +315,9 @@ HOST-KEYWORD,kraken,英国专用
 #rakuten
 HOST-SUFFIX,rakuten.co.uk,英国专用
 
-#taptapsend
+#taptapsend/moneff
 HOST-KEYWORD,taptapsend,英国专用
+HOST-KEYWORD,moneff,英国专用
 
 #plasma
 HOST-SUFFIX,plasma-one.tech,英国专用
