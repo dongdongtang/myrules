@@ -30,4 +30,7 @@ HOST-KEYWORD,celcomdigi,大马节点
 HOST-SUFFIX,boost-my.com,大马节点
 #HOST-KEYWORD,umobileapp,大马节点
 
+#youtrip
+HOST-SUFFIX,my.prod.you.co,大马节点
+
 
